@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" aria-hidden="true">
+  <defs>
+    <linearGradient id="sGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b9d"/>
+      <stop offset="100%" style="stop-color:#c2185b"/>
+    </linearGradient>
+    <path id="heart" d="M20 12 C12 4 0 8 0 18 C0 28 20 42 20 42 C20 42 40 28 40 18 C40 8 28 4 20 12 Z" fill="url(#sGrad)"/>
+  </defs>
+  <!-- Central big heart -->
+  <use href="#heart" x="70" y="50" transform="scale(1.5)"/>
+  <!-- Floating hearts -->
+  <use href="#heart" x="20" y="30" transform="scale(0.6)" opacity="0.85"/>
+  <use href="#heart" x="130" y="25" transform="scale(0.55)" opacity="0.85"/>
+  <use href="#heart" x="15" y="110" transform="scale(0.5)" opacity="0.75"/>
+  <use href="#heart" x="135" y="115" transform="scale(0.5)" opacity="0.75"/>
+  <use href="#heart" x="75" y="155" transform="scale(0.45)" opacity="0.7"/>
+  <!-- Simple hug / arms (curves) -->
+  <path d="M 50 95 Q 30 85 25 100 Q 20 118 45 120" stroke="#e91e63" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 150 95 Q 170 85 175 100 Q 180 118 155 120" stroke="#e91e63" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.8"/>
+</svg>
